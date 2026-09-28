@@ -51,8 +51,8 @@ Mubariz Rehman — [mubariz.rehman@riphah.edu.pk](mailto:mubariz.rehman@riphah.e
 Syed Saad Ahmed — [saad.jaffari15@1utar.my](mailto:saad.jaffari15@1utar.my)  
 Hamid Ur Rehman — [hamidrehman@1utar.my](mailto:hamidrehman@1utar.my)
 
-**Submitted to:** [3rd International Conference on Computing and Data Analytics (ICCDA 2026)](https://iccda.utas.edu.om/)  
-**Venue:** Salalah, Oman  
+**Submitted to:** [2026 International Conference on Innovation and Intelligence for Informatics, Computing, and Technologies (3ICT) ](https://iccda.utas.edu.om/)  
+**Venue:** University of Bahrain, Bahrain 
 **Paper status:** Submitted manuscript - waiting for acceptance
 
 A leakage-safe comparison of six deep-learning models, externally validated on an independent thyroid-ultrasound dataset and deployed as a Streamlit research application.
@@ -304,10 +304,10 @@ It is not intended to:
 @inproceedings{thyroid_external_validation_2026,
   author    = {Mir Hasnain Hyder and Mir Allahyar Khan Talpur and Ramesh Kumar Ayyasamy and Mubariz Rehman and Syed Saad Ahmed and Hamid Ur Rehman},
   title     = {Deep Learning for Ultrasound Thyroid Nodule Classification: A Comparative Study},
-  booktitle = {3rd International Conference on Computing and Data Analytics (ICCDA 2026)},
+  booktitle = {2026 International Conference on Innovation and Intelligence for Informatics, Computing, and Technologies (3ICT)},
   year      = {2026},
-  address   = {Salalah, Oman},
-  note      = {Submitted manuscript}
+  address   = {University of Bahrain, Bahrain},
+  note      = {Under review}
 }
 ```
 
