@@ -51,7 +51,7 @@ Mubariz Rehman — [mubariz.rehman@riphah.edu.pk](mailto:mubariz.rehman@riphah.e
 Syed Saad Ahmed — [saad.jaffari15@1utar.my](mailto:saad.jaffari15@1utar.my)  
 Hamid Ur Rehman — [hamidrehman@1utar.my](mailto:hamidrehman@1utar.my)
 
-**Submitted to:** [2026 International Conference on Innovation and Intelligence for Informatics, Computing, and Technologies (3ICT) ](https://iccda.utas.edu.om/)  
+**Accepted and Presented to:** [2026 International Conference on Innovation and Intelligence for Informatics, Computing, and Technologies (3ICT) ](https://iccda.utas.edu.om/)  
 **Venue:** University of Bahrain, Bahrain 
 **Paper status:** Submitted manuscript - waiting for acceptance
 
@@ -307,7 +307,7 @@ It is not intended to:
   booktitle = {2026 International Conference on Innovation and Intelligence for Informatics, Computing, and Technologies (3ICT)},
   year      = {2026},
   address   = {University of Bahrain, Bahrain},
-  note      = {Under review}
+  note      = {Accepted}
 }
 ```
 
