@@ -53,7 +53,7 @@ Hamid Ur Rehman — [hamidrehman@1utar.my](mailto:hamidrehman@1utar.my)
 
 **Accepted and Presented to:** [2026 International Conference on Innovation and Intelligence for Informatics, Computing, and Technologies (3ICT) ](https://iccda.utas.edu.om/)  
 **Venue:** University of Bahrain, Bahrain 
-**Paper status:** Submitted manuscript - waiting for acceptance
+**Paper status:** Accepted and Presented
 
 A leakage-safe comparison of six deep-learning models, externally validated on an independent thyroid-ultrasound dataset and deployed as a Streamlit research application.
 
